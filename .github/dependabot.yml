@@ -48,3 +48,7 @@ updates:
       # Did not have time to upgrade yet.
       - dependency-name: eslint
         update-types: ["version-update:semver-major"]
+      # @rollup/plugin-babel does not officially support babel 8 yet
+      # (peer dependency is @babel/core@^7.0.0).
+      - dependency-name: "@babel/*"
+        update-types: ["version-update:semver-major"]
