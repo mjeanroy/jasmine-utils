@@ -52,3 +52,8 @@ updates:
       # (peer dependency is @babel/core@^7.0.0).
       - dependency-name: "@babel/*"
         update-types: ["version-update:semver-major"]
+      # typescript@7 (native Go compiler) no longer exposes the JS compiler API
+      # from its main entry point, so @typescript-eslint/parser cannot use it
+      # (peer dependency is typescript@<6.1.0).
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
