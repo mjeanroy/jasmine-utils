@@ -47,7 +47,7 @@
     "karma-sauce-launcher": "4.3.6",
     "rimraf": "6.1.5",
     "rollup": "4.70.2",
-    "rollup-plugin-esformatter": "3.1.0",
+    "rollup-plugin-esformatter": "3.2.0",
     "rollup-plugin-istanbul": "6.0.0",
     "rollup-plugin-license": "3.7.2",
     "rollup-plugin-strip-banner": "3.1.0",
